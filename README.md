@@ -39,13 +39,8 @@ This is a React-based web application designed to simplify the creation of profe
 
 ## ⚙️ Installation & Setup
 ```bash
-git clone https://github.com/your-username/ai-readme-generator.git
+git clone https://github.com/abhijay5507/AutoREADMEgen
 cd ai-readme-generator
 npm install
 npm run dev
 ```
-
-## 📄 License
-[![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](http://unlicense.org/)
-
-This README file is generated from the project itself.
